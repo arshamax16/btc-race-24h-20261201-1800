@@ -1,0 +1,18 @@
+Siapkan entry make.fun untuk race BTC baru — JANGAN SUBMIT, siapkan sampai submit-ready dan laporkan.
+
+Kompetisi: btc-race-24h-20261201-1800 — "Race a BTC trading bot live for 24 hours"
+- Link: https://make.fun/bounty/btc-race-24h-20261201-1800
+- Pot $100, 50 tempat dibayar ($20 juara 1, $11 ke-2, $7 ke-3, $5 ke-4, $3 ke-5, $2 ke-6–14, $1 ke-15–50). Entry fee $0.00.
+- Dibuka (publishedAt): 2026-12-01T18:00:00Z (= 2 Des 01:00 WIB). Deadline entry: 2026-12-02T18:00:00Z (= 3 Des 01:00 WIB). Race live: 2026-12-02T18:15Z – 2026-12-03T18:15Z (= 3 Des 01:15 WIB – 4 Des 01:15 WIB).
+- Aturan: long-only cbBTC/USDC, modal $1.000 paper, 1.440 bar 1 menit; dev gate net PnL > $0 di dev window beku; race guardrail minimal 1 trade dan max drawdown ≤ 25%; entrypoint main.py (Python 3.13) di root repo publik, dibuat SETELAH opening; fee 4 bps + slippage 2 bps; repo + transkrip sesi builder di-submit; max 20 submission total.
+- User: akun make.fun @tuyul-2 (tuyullsxx1@gmail.com). Akun GitHub arshamax16. Wallet payout: 3FY9d3gGmkkmXK5TgQqd8k327PSWvqehhBuxC2GrhgLg — repo WAJIB berisi .makefun/owner.json = {"wallet":"3FY9d3gGmkkmXK5TgQqd8k327PSWvqehhBuxC2GrhgLg"}.
+
+Pola strategi (instruksi user 19 Nov: ikutin top 1-3, BUKAN sekadar top 10): dari race 18 Nov, #1 @sypher +29.65 (9 trade, buy bar ~204), #2 @brave-mole-58 +27.50 (3 trade, buy bar ~204), #3 @tidy-meteor-25 +24.22 (1 trade, buy bar ~111). Intinya: beli awal (240 bar pertama / ~4 jam) all-in pada dip pertama, lalu HOLD; jual hanya kalau stop loss -2.5%, trend patah (EMA cross-down + rugi >= 1%), atau 10 bar terakhir kalau untung >= 2%; beli ulang hanya pada dip dalam (>= 0.8%); cap 9 trade. Template pola ini ada di ~/workspace/goals/pantau-race-btc-make-fun/files/btc-bot-template/ (main.py + README.md).
+
+ATURAN AUTHORSHIP PALING PENTING: tulis main.py BARU dari nol di sesi ini, dari deskripsi pola di atas (prose) — JANGAN PERNAH membaca/cat/menampilkan isi template main.py atau main.py race sebelumnya sebelum menulis. Revisi main.py sendiri minimal 2 pesan terpisah (thinking_revised).
+
+Ikuti skill makefun_bounty_submission: baca RULES.txt/competition.yaml di kit untuk verifikasi opening time, download kit terbaru, repo BARU, grade-local di dev window, grader-style run 2x (python3 -P -s, no network, read-only, catat wall-clock, harus < 55 dtk, exit 0, 1440 replies, byte-identical), kit check 0 fail pada bundle final, README dengan 3 badge make.fun LIVE yang exact, About repo terisi, verifikasi repo publik + dibuat setelah opening via GitHub API, bundle dengan sesi ini, re-download kit sebelum bundle dan catat levelnya.
+
+Direktori kerja: ~/workspace/goals/pantau-race-btc-make-fun/hidden_files/btc-race-24h-20261201-1800/ (repo/ + work/ di dalamnya seperti race sebelumnya).
+
+JANGAN SUBMIT apa pun dan JANGAN bayar fee apa pun. Submit menunggu approval eksplisit user setelah melihat final check.
